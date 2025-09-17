@@ -1,0 +1,28 @@
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bold {
+    text-align: center;
+    /* Center the text inside the card */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    
+    /* font-weight: bold; */
+}
+.underline {
+    text-decoration: underline;
+}
+.underline:hover{
+    color: rgb(143, 151, 187);
+    font-weight: bolder;}
+    
+.dropdown-items p:hover{
+    color: rgb(143, 151, 187);
+    font-weight: bolder;
+}
+.dropdown-items a{
+    color: black;
+    text-decoration: none;
+}

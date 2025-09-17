@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Big+Shoulders+Stencil:opsz,wght@10..72,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    height: 80px;
+    /* Set a fixed height for the header */
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    /* Adjust padding as needed */
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+nav ul {
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+nav ul li {
+    list-style-type: none;
+    font-family: "Big Shoulders Inline", sans-serif;
+    padding: 0 20px;
+    /* Adjust padding as needed */
+    font-size: 1.5rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    color: rgb(156, 171, 240);
+    font-weight: bolder;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    color: rgb(156, 171, 240);
+    font-weight: bolder;
+    transform: scale(1.1);
+  
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-family: "Dancing Script", cursive;
+    font-size: 28px;
+    text-decoration: underline;
+}
+.dropdown {
+    position: relative; /* Ensure relative positioning */
+    display: inline-block; /* Allow proper alignment */
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%; /* Place it directly below the dropdown */
+    left: -106px;
+    background: white;
+    color: black;
+    width: 50vw;
+    padding: 20px;
+    box-shadow: 10px 6px 9px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Ensure it's above other elements */
+    border-radius: 5px;
+}
+.dropdown-menu {
+    display: flex;
+    gap: 20px;
+}
+
+.dropdown-items {
+    flex: 1;
+}
+
+.dropdown-image img {
+  width: 180px;
+  height: 97px;
+  margin: 12px 19px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Show Dropdown on Hover */
+.dropdown:hover .dropdown-content {
+    display: block; /* Show dropdown on hover */
+}
+
+
+.logo img {
+    max-height: 168px;
+    height: auto;
+    width: auto;
+    display: block;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+
+}
+
+.search-bar input {
+    width: 200px;
+    padding: 5px;
+}
+
+.search-bar button {
+    padding: 5px 10px;
+}
+
+.container {
+    min-height: calc(100vh - 80px - 30px);
+    background-color: white;
+}
+
+.slider {
+    background-color: #f9f9f9;
+    /* Background color for the card */
+    border: 1px solid #ddd;
+    /* Border for the card */
+    border-radius: 8px;
+    /* Rounded corners for the card */
+    padding: 20px;
+    margin: 10px 35px;
+}
+
+.slider img {
+    width: 100%;
+    height: 250px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: nowrap;
+    /* Prevent cards from wrapping to the next line */
+    justify-content: flex-start;
+    /* Align cards to the start horizontally */
+    gap: 20px;
+    /* Add space between cards */
+    padding: 20px;
+    /* Add padding around the cards container */
+    overflow-x: auto;
+    /* Allow horizontal scrolling if needed */
+}
+.card-link {
+    text-decoration: none; /* Remove underline from links */
+    color: inherit; /* Inherit text color */
+    display: block; /* Make the link a block element */
+}
+
+.card {
+    background-color: #f9f9f9;
+    /* Background color for the card */
+    border: 1px solid #ddd;
+    /* Border for the card */
+    border-radius: 8px;
+    /* Rounded corners for the card */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    /* Shadow for the card */
+    width: 200px;
+    /* Fixed width for the card */
+    padding: 20px;
+    /* Padding inside the card */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: scale(1.1); /*Scale up the card slightly*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Increase the shadow for a pop-out effect */
+}
+
+.card-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.card-img {
+    max-width: 100%;
+    max-height: 150px;
+    /* Set a max-height for the image */
+    object-fit: cover;
+    /* Ensure the image covers the container without distortion */
+    margin-bottom: 10px;
+    /* Add space below the image */
+    animation-name: zoom-in;
+}
+
+
+
+
+
+
+
+
+footer {
+    background-color: black;
+    color: white;
+    height: 30px;
+    font-family: "Big Shoulders Inline", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-size: 1.5rem;
+}
